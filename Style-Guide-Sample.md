@@ -20,9 +20,9 @@ _The following content is a sample Style Guide document created for a project in
     * [Acronyms](##Acronyms)
 
 # INTRODUCTION
-This style guide is meant to provide standard guidance and examples for writing, editing, and styling documentation in support of the DISA ICAM project. This style guide should be applied to all instructional documentation such as build guides, user guides, test cases, Standard Operating Procedures, etc. It does not apply to Requirements Traceability Matrices.
+This style guide is meant to provide standard guidance and examples for writing, editing, and styling documentation. This style guide should be applied to all instructional documentation such as build guides, user guides, test cases, Standard Operating Procedures, etc. It does not apply to Requirements Traceability Matrices.
 
-This guide does not include template requirements or guidance – this information is included in the DISA and GDIT templates.
+This guide does not include template requirements or guidance – this information is included in the templates themselves.
 
 Technical Writers/Testers, Configuration Managers, and other documentation support personnel should reference this guide when drafting and editing materials to be finalized and delivered. As more examples or standards are discovered, the Lead Technical Writer and Configuration Manager will update this style guide and distribute to the appropriate team members.
 
