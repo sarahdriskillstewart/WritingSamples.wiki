@@ -2,7 +2,7 @@ _The following content is a sample Style Guide document created for a project in
 
 ***
 
-### Table of Contents
+**Table of Contents**
 
 * [Introduction](#INTRODUCTION)
 * [Formatting](#FORMTATTING)
