@@ -42,7 +42,7 @@ Use the Courier New font for code and commands.
 Indent paragraphs for code blocks (longer than a single command or commands that extend past one line).
 > Run the following command:
 
-        `/opt/radiantone/vds/bin/vdsconfig.sh set-property -name "specialSettings(SKIP_HOSTNAME_VERIFICATION)" -value "true"`
+        /opt/radiantone/vds/bin/vdsconfig.sh set-property -name "specialSettings(SKIP_HOSTNAME_VERIFICATION)" -value "true"
 ## Underline
 Use underline sparingly and only when absolutely necessary for emphasis or to avoid confusion and ambiguity.
 > If the repository size limit needs to be changed, <u>at the Group level</u> (rather than the Global level as was done in the previous steps), navigate to **Admin > Settings > General**.
