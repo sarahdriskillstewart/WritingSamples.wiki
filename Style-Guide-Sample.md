@@ -101,6 +101,14 @@ Match the case of the UI, e.g., if the button is all lowercase, the reference to
 > _If the button is all caps_: Click **OK**. 
 
 > _If the button is lowercase_: Click **ok**.
+#  
+Delete unnecessary words, such as “in order to,” “that,” “as a result,” etc. If the sentence makes sense without the word or phrase, remove it.
+> <strike>In order</strike> to submit a new request, click **Request Access**.
+
+> Ensure <strike>that</strike> **Auto-save** is selected.
+
+> <strike>As a result,</strike> the _Summary_ page displays.
+
 ## Numbers
 Spell out numbers one through ten unless used in a series (references the same type of item) within a sentence or paragraph that contains larger numbers.
 > Select between 1 to 16 roles.
