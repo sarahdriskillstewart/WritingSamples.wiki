@@ -22,13 +22,14 @@ _The following content is a sample Style Guide document created for a project in
 # INTRODUCTION
 This style guide is meant to provide standard guidance and examples for writing, editing, and styling documentation. This style guide should be applied to all instructional documentation such as build guides, user guides, test cases, Standard Operating Procedures, etc. It does not apply to Requirements Traceability Matrices.
 
-This guide does not include template branding or guidance – this information is included in the templates themselves. The purpose of this style guide is to cover the writing and styling rules for the content written in our established, branded templates.
+This style guide does not include template branding or guidance, such as how to format headings, lists, paragraph spacing, etc. – this information is set up and explained in the templates themselves. The purpose of this style guide is to cover the writing and styling rules for the content written in our established, branded templates.
 
 Technical Writers/Testers, Configuration Managers, and other documentation support personnel should reference this guide when drafting and editing materials to be finalized and delivered. As more examples or standards are discovered, the Lead Technical Writer and Configuration Manager will update this style guide and distribute to the appropriate team members.
 
 ***NOTE:** These standards are based on the Microsoft Manual of Style (MMOS), though there may be some deviation. Where the MMOS and this style guide conflict, this style guide takes precedence.
 
 # FORMATTING
+The following sections define the formatting standards for the content written within our project templates. Formatting for headings, lists, paragraph spacing, etc. is built-in to the templates and therefore, is not defined in this style guide. Refer to the templates for paragraph formatting standards.
 ## Bold
 Bold clickable/selectable buttons, page objects, and menu items.
 > Click the Directory Namespace tab.
@@ -54,6 +55,7 @@ For lists of items with an introductory word or phrase, bold the introductory wo
 
 
 # SYNTAX
+The following sections define the syntactical standards for the content written within our project templates. Complying with these standards helps ensure documents written by multiple authors are consistent and concise. 
 ## UI Interactions
 Buttons and other UI elements are "clicked;" list/menu items are "selected"
 > Click the **Directory Namespace** tab.
